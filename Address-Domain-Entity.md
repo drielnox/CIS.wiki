@@ -1,8 +1,9 @@
 # Address
-The address domain entity contains the following members and methods.
+Represent an address of a person or juridical entity.
 ## Depends
 None
 ## Members
+### Fields
 * Street
   * Type: _string_
   * Min lenght: _to be defined_
@@ -26,4 +27,5 @@ None
   * Max lenght: _50_
   * Nullable: _false_
   * Allowed characters: _Alpha + Space_
-## Methods
+
+### Methods
