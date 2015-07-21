@@ -9,7 +9,7 @@ None
   * Min lenght: _to be defined_
   * Max lenght: _50_
   * Nullable: _false_
-  * Allowed characters: _Alpha + Space_
+  * Allowed characters: _Alpha + Numeric + Space_
 * Number
   * Type: _int_
   * Min value: _1_
